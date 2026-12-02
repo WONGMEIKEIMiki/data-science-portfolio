@@ -1,12 +1,23 @@
 # Data Science Portfolio
 
-This repository hosts my personal data science portfolio website, published using **GitHub Pages**. 
+Personal data science portfolio website built with HTML, CSS, and GitHub Pages.
 
-It features my background, core technical skill set, and a showcase of my data analytics projects.
+## Live website
 
+[View the portfolio](https://wongmeikeimiki.github.io/data-science-portfolio/)
 
-### 🔗 Quick Links
+## Featured projects
 
-* 🌐 **Live Portfolio Website**: https://wongmeikeimiki.github.io/data-science-portfolio/
+- Global Obesity & GDP Analysis
+- Economic Development & Obesity
+- First-Marriage Trends in Macau
 
-* 📁 **Data Science Project (Spotify Financial Performance Analysis)**: https://github.com/WONGMEIKEIMiki/data-science-project.git
+## Structure
+
+```text
+├── assets/
+│   ├── hero-banner.png
+│   └── style.css
+├── index.html
+└── README.md
+```
