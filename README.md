@@ -34,7 +34,6 @@ A responsive portfolio website showcasing my work in data analytics, statistical
 ```text
 data-science-portfolio/
 ├── assets/
-│   ├── hero-banner.png
-│   └── style.css
+│   └── hero-banner.png
 ├── index.html
 └── README.md
